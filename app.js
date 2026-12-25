@@ -3,7 +3,7 @@ const CARTA="Nadela, mi amor: hice este arbolito para que veas lo que yo veo cua
 const T=THREE,V=(x,y,z)=>new T.Vector3(x,y,z),R=Math.random;
 const S=new T.Scene(),cam=new T.PerspectiveCamera(45,1,.1,100),r=new T.WebGLRenderer({antialias:true,alpha:true});
 r.setPixelRatio(Math.min(devicePixelRatio,2));document.body.append(r.domElement);
-function size(){r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.position.set(0,1,Math.max(12,7/cam.aspect));cam.lookAt(0,.3,0);cam.updateProjectionMatrix()}
+function size(){r.setSize(innerWidth,innerHeight);cam.aspect=innerWidth/innerHeight;cam.position.set(0,1,Math.max(13.5,10.5/cam.aspect));cam.lookAt(0,.3,0);cam.updateProjectionMatrix()}
 addEventListener("resize",size);size();
 S.add(new T.HemisphereLight(0xcfe0ff,0x203018,.85));const sun=new T.DirectionalLight(0xfff0d0,.7);sun.position.set(4,6,8);S.add(sun);
 const G=new T.Group();S.add(G);
